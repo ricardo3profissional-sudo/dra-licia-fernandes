@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Lícia Fernandes | Odontologia e Endodontia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --sage: #B8C9B9;
+      --sage-light: #DCE5DC;
+      --forest: #2F4F3E;
+      --forest-dark: #1F3529;
+      --gold: #C5A059;
+      --gold-hover: #B08D47;
+      --bg: #F9FAF9;
+      --white: #FFFFFF;
+      --text: #2B332E;
+      --text-muted: #5A665E;
+      --shadow: 0 12px 32px rgba(31, 53, 41, 0.08);
+      --radius: 16px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .logo-text {
+      font-family: 'Playfair Display', serif;
+      color: var(--forest-dark);
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Cabeçalho */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--sage-light);
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 76px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .monogram {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--forest-dark);
+      color: var(--gold);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .brand-info .logo-text {
+      font-size: 1.1rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--forest-dark);
+    }
+
+    .brand-info span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+    }
+
+    nav a {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--forest);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      border: none;
+    }
+
+    .btn-primary {
+      background-color: var(--forest);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(47, 79, 62, 0.25);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--forest-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--white);
+      box-shadow: 0 4px 14px rgba(197, 160, 89, 0.3);
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--forest);
+      border: 2px solid var(--forest);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--sage-light);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0;
+      background: linear-gradient(135deg, var(--sage-light) 0%, var(--bg) 60%, var(--white) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(197, 160, 89, 0.14);
+      color: var(--forest-dark);
+      border: 1px solid var(--gold);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      letter-spacing: 0.4px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.18;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-image-card {
+      display: flex;
+      justify-content: center;
+    }
+
+    .hero-image-card img {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      object-fit: contain;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      background: var(--white);
+      border: 1px solid var(--sage-light);
+    }
+
+    /* Seções */
+    section {
+      padding: 72px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 48px;
+    }
+
+    .section-header .subtitle {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 1.4px;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      margin-bottom: 12px;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+    }
+
+    /* Serviços */
+    .services-section {
+      background-color: var(--white);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: var(--bg);
+      border: 1px solid var(--sage-light);
+      border-top: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .service-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .service-link {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--forest);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+    }
+
+    .service-link:hover {
+      color: var(--gold);
+    }
+
+    /* Nosso Espaço */
+    .space-section {
+      background: linear-gradient(180deg, var(--sage-light) 0%, var(--bg) 100%);
+    }
+
+    .space-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .space-image img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: block;
+      border: 4px solid var(--white);
+    }
+
+    .space-content h3 {
+      font-size: 1.7rem;
+      margin-bottom: 14px;
+    }
+
+    .space-content p {
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .space-list {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+
+    .space-list li {
+      margin-bottom: 10px;
+      padding-left: 24px;
+      position: relative;
+      font-weight: 600;
+      color: var(--forest-dark);
+    }
+
+    .space-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    /* Pré-Cadastro */
+    .booking-section {
+      background-color: var(--white);
+    }
+
+    .booking-card {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 1px solid var(--sage-light);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group label {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--forest-dark);
+    }
+
+    .form-group input,
+    .form-group select {
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--sage);
+      background: var(--white);
+      font-family: 'Open Sans', sans-serif;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border-color: var(--forest);
+    }
+
+    /* Contato e Mapa */
+    .contact-section {
+      background-color: var(--sage-light);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .contact-info {
+      background: var(--white);
+      padding: 32px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .info-block h4 {
+      font-size: 0.95rem;
+      color: var(--gold);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .info-block p, .info-block a {
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .hours-list {
+      list-style: none;
+      font-size: 0.92rem;
+    }
+
+    .hours-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px dashed var(--sage-light);
+    }
+
+    .map-container {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      min-height: 360px;
+      background: var(--white);
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 360px;
+      border: 0;
+    }
+
+    /* Rodapé */
+    footer {
+      background-color: var(--forest-dark);
+      color: var(--sage-light);
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.88rem;
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    /* Botão Flutuante WhatsApp */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-color: #25D366;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      z-index: 999;
+      transition: transform 0.25s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* Responsivo */
+    @media (max-width: 900px) {
+      nav {
+        display: none;
+      }
+
+      .hero-grid,
+      .space-grid,
+      .contact-grid,
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 40px 0;
+      }
+
+      .booking-card {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container nav-wrapper">
+
+      <a href="#inicio" class="brand">
+        <div class="monogram">L</div>
+
+        <div class="brand-info">
+          <div class="logo-text">Dra. Lícia Fernandes</div>
+          <span>CRO 16439 • Endodontia</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#espaco">Nosso Espaço</a></li>
+          <li><a href="#agendamento">Agendamento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="btn btn-gold"
+        onclick="abrirWhatsApp('Olá, Dra. Lícia! Vim pelo site e gostaria de agendar uma avaliação.')"
+      >
+        Agendar
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="hero">
+
+    <div class="container hero-grid">
+
+      <div>
+
+        <div class="hero-badge">
+          Cirurgiã Dentista • Especialista em Endodontia
+        </div>
+
+        <h1>Seu Sorriso Merece Cuidado!</h1>
+
+        <p>
+          Atendimento odontológico humanizado, moderno e seguro em Aparecida de Goiânia.
+          Cuidamos da saúde e da estética do seu sorriso com tecnologia e atenção a cada detalhe.
+        </p>
+
+        <div class="hero-actions">
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            onclick="abrirWhatsApp('Olá, Dra. Lícia! Vim pelo site e gostaria de agendar uma avaliação.')"
+          >
+            Agendar Avaliação no WhatsApp
+          </button>
+
+          <a href="#agendamento" class="btn btn-outline">
+            Preencher Pré-Cadastro
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-image-card">
+        <img
+          src="1000764197_4.jpg"
+          alt="Dra. Lícia Fernandes - Cirurgiã Dentista Especialista em Endodontia"
+        />
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="services-section">
+
+    <div class="container">
+
+      <div class="section-header">
+        <span class="subtitle">Tratamentos</span>
+        <h2>Nossos Serviços</h2>
+        <p>
+          Soluções completas em odontologia clínica, especializada e estética facial para você e sua família.
+        </p>
+      </div>
+
+      <div class="services-grid" id="services-container"></div>
+
+    </div>
+
+  </section>
+
+  <!-- Nosso Espaço -->
+  <section id="espaco" class="space-section">
+
+    <div class="container">
+
+      <div class="section-header">
+        <span class="subtitle">Estrutura</span>
+        <h2>Conheça Nosso Espaço</h2>
+        <p>
+          Um ambiente preparado para oferecer conforto, tranquilidade e biossegurança em cada consulta.
+        </p>
+      </div>
+
+      <div class="space-grid">
+
+        <div class="space-image">
+          <img
+            src="1000764429.jpg"
+            alt="Consultório Odontológico Dra. Lícia Fernandes"
+          />
+        </div>
+
+        <div class="space-content">
+
+          <h3>Conforto e cuidado em cada detalhe</h3>
+
+          <p>
+            Nosso consultório no Setor Aeroporto Sul foi pensado para que você se sinta acolhido desde a chegada, com equipamentos modernos e atendimento personalizado.
+          </p>
+
+          <ul class="space-list">
+            <li>Equipamentos modernos para Endodontia e Clínica Geral</li>
+            <li>Ambiente higienizado seguindo rigorosos protocolos</li>
+            <li>Atendimento pontual com horário marcado</li>
+            <li>Localização de fácil acesso em Aparecida de Goiânia</li>
+          </ul>
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            onclick="abrirWhatsApp('Olá, Dra. Lícia! Vim pelo site, vi as fotos do consultório e gostaria de agendar uma visita.')"
+          >
+            Agendar minha consulta
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Pré-Cadastro -->
+  <section id="agendamento" class="booking-section">
+
+    <div class="container">
+
+      <div class="section-header">
+        <span class="subtitle">Atendimento Rápido</span>
+        <h2>Pré-Cadastro e Agendamento</h2>
+        <p>
+          Preencha os dados abaixo e envie sua solicitação direto para o nosso WhatsApp já identificada como vinda do site.
+        </p>
+      </div>
+
+      <div class="booking-card">
+
+        <form id="booking-form">
+
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label for="nome">Seu nome completo</label>
+              <input
+                type="text"
+                id="nome"
+                placeholder="Ex: Maria Silva"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Seu telefone / WhatsApp</label>
+              <input
+                type="tel"
+                id="telefone"
+                placeholder="(62) 90000-0000"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="servico">Serviço de interesse</label>
+              <select id="servico" required>
+                <option value="Avaliação Geral">Avaliação Geral</option>
+                <option value="Canal (Endodontia)">Canal (Endodontia)</option>
+                <option value="Restauração">Restauração</option>
+                <option value="Limpeza">Limpeza</option>
+                <option value="Prótese">Prótese</option>
+                <option value="Implante">Implante</option>
+                <option value="Ortodontia">Ortodontia</option>
+                <option value="Extração">Extração</option>
+                <option value="Clareamento">Clareamento</option>
+                <option value="Facetas">Facetas</option>
+                <option value="Botox">Botox</option>
+                <option value="Preenchimento">Preenchimento</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="periodo">Melhor período</label>
+              <select id="periodo" required>
+                <option value="Manhã">Manhã</option>
+                <option value="Tarde">Tarde</option>
+                <option value="Sábado pela manhã">Sábado pela manhã</option>
+              </select>
+            </div>
+
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-gold"
+            style="width: 100%;"
+          >
+            Enviar Solicitação no WhatsApp
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Contato e Mapa -->
+  <section id="contato" class="contact-section">
+
+    <div class="container">
+
+      <div class="section-header">
+        <span class="subtitle">Localização</span>
+        <h2>Contato e Horários</h2>
+        <p>
+          Venha nos visitar ou entre em contato pelos nossos canais oficiais.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+
+          <div class="info-block">
+            <h4>Endereço</h4>
+            <p>
+              R. Buenos Aires, Qd 10 - Lt 07 - St. Aeroporto Sul<br />
+              Aparecida de Goiânia - GO, 74947-330
+            </p>
+          </div>
+
+          <div class="info-block">
+            <h4>Telefones</h4>
+
+            <p>
+              <strong>WhatsApp:</strong>
+              <a
+                href="#"
+                onclick="event.preventDefault(); abrirWhatsApp('Olá, Dra. Lícia! Vim pelo site e gostaria de informações sobre consultas.');"
+                style="color: var(--forest); font-weight: 700;"
+              >
+                (62) 99150-6617
+              </a>
+            </p>
+
+            <p>
+              <strong>Fixo:</strong>
+              <a href="tel:+556235885701">(62) 3588-5701</a>
+            </p>
+          </div>
+
+          <div class="info-block">
+            <h4>Horário de Funcionamento</h4>
+
+            <ul class="hours-list">
+              <li>
+                <span>Segunda a quinta-feira</span>
+                <strong>08:30 – 17:00</strong>
+              </li>
+              <li>
+                <span>Sexta-feira</span>
+                <strong>08:00 – 17:00</strong>
+              </li>
+              <li>
+                <span>Sábado</span>
+                <strong>08:00 – 11:30</strong>
+              </li>
+              <li>
+                <span>Domingo</span>
+                <strong>Fechado</strong>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            onclick="abrirWhatsApp('Olá, Dra. Lícia! Vim pelo site e gostaria de agendar meu horário.')"
+          >
+            Falar no WhatsApp Agora
+          </button>
+
+        </div>
+
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps?q=R.+Buenos+Aires,+Qd+10+-+Lt+07+-+St.+Aeroporto+Sul,+Aparecida+de+Goi%C3%A2nia+-+GO,+74947-330&output=embed"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa da Clínica Dra. Lícia Fernandes"
+          ></iframe>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p>
+        <strong>Dra. Lícia Fernandes</strong> —
+        Cirurgiã Dentista Especialista em Endodontia • CRO 16439
+      </p>
+
+      <p style="margin-top: 6px; opacity: 0.8;">
+        © 2026 Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a
+    href="#"
+    class="whatsapp-float"
+    aria-label="Falar no WhatsApp"
+    onclick="event.preventDefault(); abrirWhatsApp('Olá, Dra. Lícia! Vim pelo site e gostaria de agendar uma avaliação.');"
+  >
+    <svg
+      width="32"
+      height="32"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.132.559 4.132 1.537 5.864l-1.635 5.973 6.115-1.604c1.682.917 3.607 1.438 5.654 1.438 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.841c-1.838 0-3.549-.532-4.991-1.451l-.358-.228-3.711.973.991-3.619-.251-.373c-.995-1.479-1.522-3.219-1.522-5.041 0-5.426 4.414-9.841 9.842-9.841 5.426 0 9.841 4.415 9.841 9.841 0 5.427-4.415 9.841-9.841 9.841z"/>
+    </svg>
+  </a>
+
+  <script>
+    const WHATSAPP_NUMBER = '5562991506617';
+
+    function abrirWhatsApp(mensagem) {
+      const texto = encodeURIComponent(mensagem);
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${texto}`;
+
+      window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    const servicos = [
+      {
+        nome: 'Canal (Endodontia)',
+        desc: 'Tratamento especializado para preservar o seu dente natural com conforto e segurança.'
+      },
+      {
+        nome: 'Restauração',
+        desc: 'Recuperação estética e funcional de dentes danificados ou com cáries.'
+      },
+      {
+        nome: 'Limpeza',
+        desc: 'Profilaxia completa para manter gengivas saudáveis e sorriso sempre fresco.'
+      },
+      {
+        nome: 'Prótese',
+        desc: 'Soluções sob medida para devolver mastigação, conforto e harmonia ao sorriso.'
+      },
+      {
+        nome: 'Implante',
+        desc: 'Reabilitação oral moderna e segura para substituição de dentes ausentes.'
+      },
+      {
+        nome: 'Ortodontia',
+        desc: 'Alinhamento dentário para melhorar a estética facial e a saúde da mordida.'
+      },
+      {
+        nome: 'Extração',
+        desc: 'Procedimentos cirúrgicos cuidadosos, seguros e com acompanhamento adequado.'
+      },
+      {
+        nome: 'Clareamento',
+        desc: 'Tratamentos supervisionados para deixar seu sorriso mais branco e luminoso.'
+      },
+      {
+        nome: 'Facetas',
+        desc: 'Transformação estética para corrigir formato, cor e proporção dos dentes.'
+      },
+      {
+        nome: 'Botox',
+        desc: 'Aplicação terapêutica e estética para suavizar linhas e promover equilíbrio facial.'
+      },
+      {
+        nome: 'Preenchimento',
+        desc: 'Harmonização sutil e natural para realçar os traços do rosto.'
+      }
+    ];
+
+    const container = document.getElementById('services-container');
+
+    servicos.forEach(s => {
+      const card = document.createElement('div');
+
+      card.className = 'service-card';
+
+      card.innerHTML = `
+        <div>
+          <h3>${s.nome}</h3>
+          <p>${s.desc}</p>
+        </div>
+        <span class="service-link" role="button" tabindex="0">
+          Tenho interesse →
+        </span>
+      `;
+
+      const link = card.querySelector('.service-link');
+
+      link.addEventListener('click', () => {
+        abrirWhatsApp(
+          `Olá, Dra. Lícia! Vim pelo site e tenho interesse no serviço de ${s.nome}. Gostaria de agendar uma avaliação.`
+        );
+      });
+
+      link.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          link.click();
+        }
+      });
+
+      container.appendChild(card);
+    });
+
+    document.getElementById('booking-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nome = document.getElementById('nome').value.trim();
+      const telefone = document.getElementById('telefone').value.trim();
+      const servico = document.getElementById('servico').value;
+      const periodo = document.getElementById('periodo').value;
+
+      const msg =
+        `Olá, Dra. Lícia! Vim pelo site e preenchi meu pré-cadastro:\n\n` +
+        `*Nome:* ${nome}\n` +
+        `*Telefone:* ${telefone}\n` +
+        `*Serviço:* ${servico}\n` +
+        `*Melhor período:* ${periodo}\n\n` +
+        `Gostaria de confirmar meu horário.`;
+
+      abrirWhatsApp(msg);
+    });
+  </script>
+
+</body>
+</html>
